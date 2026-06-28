@@ -85,10 +85,10 @@
 cd $HERMES_HOME/skills
 
 # 克隆本技能
-git clone https://github.com/<your-name>/hermes-skill-bazi-astrology.git research/bazi-astrology
+git clone https://github.com/WXpor/bazi-astrology.git research/bazi-astrology
 
-# 或者直接复制
-cp -r bazi-astrology/ $HERMES_HOME/skills/research/bazi-astrology/
+# Windows PowerShell 用户也可以手动下载并解压到：
+# $env:HERMES_HOME\skills\research\bazi-astrology\
 ```
 
 ### 触发条件
