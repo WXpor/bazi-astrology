@@ -370,6 +370,17 @@ tips:
 
 ---
 
+## Open-Source Distribution
+
+本技能已准备好开源分发：
+- `README.md` — 英文开源文档（安装、用法、FAQ、许可）
+- `LICENSE` — MIT License
+- Git 仓库已初始化，分支 `main`，初始提交已就绪
+
+国内推送 GitHub 参考 `references/github-push-china.md`
+
+---
+
 ## Classic Texts Reference
 
 详见: `references/classic-texts.md`
