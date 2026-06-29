@@ -133,7 +133,7 @@ git clone https://github.com/WXpor/bazi-astrology.git research/bazi-astrology
 ### 完整分析示例
 
 ```
-用户: 八字：戊寅年 辛酉月 戊寅日 己未时，男性，帮我全面分析
+用户: "八字信息"，男性，帮我全面分析
 ```
 
 AI 自动执行的流程：
